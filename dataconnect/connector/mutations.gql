@@ -10,7 +10,7 @@
 #     data: {
 #       title: $title
 #       genre: $genre
-#       imageUrl: $imageUrl
+#       imageUrl: $imageUrl 
 #     }
 #   )
 # }
