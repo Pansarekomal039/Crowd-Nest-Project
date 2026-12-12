@@ -6,4 +6,4 @@ const App = () => {
   return <RootStack />;
 }
 
-export default App;
+export default App; 
